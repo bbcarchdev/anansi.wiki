@@ -3,9 +3,9 @@
 It consists of:
 
 * [libcrawl](libcrawl), a library for implementing web crawlers.
-* `crawld`, a daemon which uses a relational database-based queue.
+* [crawld](crawld), a daemon which uses a relational database-based queue.
 * *Processors* which can be enabled with `crawld`, in order to provide additional functionality.
-* Some *utilities* built using `libcrawl`
+* Some [utilities](libcrawl#examples) built using `libcrawl`
 
 ## Etymology
 
