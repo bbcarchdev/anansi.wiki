@@ -1,5 +1,3 @@
-# libcrawl
-
 [libcrawl](https://github.com/bbcarchdev/anansi/tree/develop/libcrawl) is a framework for implementing a web crawler. It implements the core logic of a crawler, including the ability to fetch resources using [libcurl](https://curl.haxx.se), while leaving it to the application to provide implementations of queues and policies.
 
 The public interface to libcrawl can be found in [libcrawl.h](https://github.com/bbcarchdev/anansi/blob/develop/libcrawl/libcrawl.h). 
