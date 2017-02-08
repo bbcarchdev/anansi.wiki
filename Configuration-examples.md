@@ -3,13 +3,12 @@
 [crawler]
 detach=yes
 verbose=no
-threads=<%= @vars['SERVER_ANANSI_THREADCOUNT'] %>
+threads=1
 
 [cluster]
 name=anansi
-<% if @registry %>
-registry=<%= @registry %>
-environment=<%= @environment %>
+registry=pgsql://USER:PASS@HOST/DBNAME
+environment=live
 
 [processor]
 name=lod
@@ -57,14 +56,14 @@ whitelist="http://opendatacommons.org/licenses/odbl/1.0/"
 whitelist="http://collection.britishmuseum.org/licensing.html"
 
 [cache]
-uri=s3://anansi-<%= @environment %>/
-endpoint=s.ch.internal
-username=<%= @vars['SERVER_S3_ACCESS'] %>
-password=<%= @vars['SERVER_S3_SECRET'] %>
+uri=s3://BUCKETNAME/
+; endpoint=ALTERNATIVE-S3-HOST
+username=ACCESS-KEY
+password=SECRET-KEY
 
 [queue]
 name=db
-uri=<%= @queue %>
+uri=pgsql://USER:PASS@HOST/DBNAME
 debug-queries=no
 debug-errors=yes
 
